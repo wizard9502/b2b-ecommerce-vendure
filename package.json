@@ -1,0 +1,28 @@
+{
+    "name": "b2b-ecommerce-platform",
+    "version": "1.0.0",
+    "description": "B2B Multi-Tenant Ecommerce Platform with Vendure, Supabase, and Vercel",
+    "private": true,
+    "workspaces": [
+        "vendure",
+        "apps/*"
+    ],
+    "scripts": {
+        "vendure:dev": "npm run dev --workspace=vendure",
+        "vendure:build": "npm run build --workspace=vendure",
+        "merchant:dev": "npm run dev --workspace=merchant-dashboard",
+        "merchant:build": "npm run build --workspace=merchant-dashboard",
+        "referral:dev": "npm run dev --workspace=referral-dashboard",
+        "referral:build": "npm run build --workspace=referral-dashboard"
+    },
+    "keywords": [
+        "vendure",
+        "ecommerce",
+        "b2b",
+        "multi-tenant",
+        "supabase",
+        "vercel"
+    ],
+    "author": "",
+    "license": "ISC"
+}

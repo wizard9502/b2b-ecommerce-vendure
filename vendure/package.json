@@ -1,0 +1,33 @@
+{
+  "name": "vendure-b2b-platform",
+  "version": "1.0.0",
+  "description": "B2B Multi-Tenant Ecommerce Platform powered by Vendure",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vendure",
+    "ecommerce",
+    "b2b",
+    "multi-tenant"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.0.9",
+    "@vendure/admin-ui-plugin": "^3.5.2",
+    "@vendure/asset-server-plugin": "^3.5.2",
+    "@vendure/core": "^3.5.2",
+    "@vendure/email-plugin": "^3.5.2",
+    "better-sqlite3": "^12.6.2",
+    "dotenv": "^17.2.3",
+    "pg": "^8.17.2",
+    "ts-node": "^10.9.2",
+    "typeorm": "^0.3.28",
+    "typescript": "^5.9.3"
+  }
+}

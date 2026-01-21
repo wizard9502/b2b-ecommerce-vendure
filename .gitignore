@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vendure
+vendure/static/
+vendure/admin-ui/
+vendure/*.sqlite
+
+# Package locks (keep only root)
+apps/*/package-lock.json
+vendure/package-lock.json
